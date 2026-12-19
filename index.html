@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Karpon — motion design, launch videos and creative storytelling.">
+  <title>Karpon — Motion Design</title>
+  <link rel="preload" href="assets/website-design.svg" as="image" type="image/svg+xml">
+  <style>
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:#fff}
+    body{margin:0;background:#fff;color:#111;font-family:Arial,sans-serif}
+    .page{position:relative;width:min(100%,1440px);margin:0 auto;line-height:0}
+    .artwork{display:block;width:100%;height:auto}
+    .hit{position:absolute;display:block;z-index:2;line-height:1;outline-offset:3px}
+    .hit:focus-visible{outline:2px solid #1769ff;border-radius:8px}
+    /* Hotspots use the original 1440 × 10551 Figma canvas coordinates. */
+    .home{left:20.2%;top:.34%;width:10%;height:.52%}
+    .video-types{left:24.9%;top:.34%;width:8.1%;height:.52%}
+    .expertise{left:32.5%;top:.34%;width:6.8%;height:.52%}
+    .pricing{left:39%;top:.34%;width:5.3%;height:.52%}
+    .contact{left:45%;top:.34%;width:7.1%;height:.52%}
+    .blog{left:51.7%;top:.34%;width:4.5%;height:.52%}
+    .schedule{left:63.5%;top:.34%;width:10.8%;height:.52%}
+    .hero-cta{left:13.9%;top:5.1%;width:10.5%;height:.38%}
+    @media(max-width:600px){
+      .hit{min-height:10px}
+      .page{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <main class="page" aria-label="Karpon portfolio website">
+    <img class="artwork" src="assets/website-design.svg" width="1440" height="10551" alt="Karpon motion design portfolio, including services, projects, process, pricing and contact information">
+    <a class="hit home" href="#top" aria-label="Home"></a>
+    <a class="hit video-types" href="#video-types" aria-label="Video types"></a>
+    <a class="hit expertise" href="#expertise" aria-label="Expertise"></a>
+    <a class="hit pricing" href="#pricing" aria-label="Pricing"></a>
+    <a class="hit contact" href="#contact" aria-label="Contact"></a>
+    <a class="hit blog" href="#blog" aria-label="Blog"></a>
+    <a class="hit schedule" href="#contact" aria-label="Schedule a call"></a>
+    <a class="hit hero-cta" href="#contact" aria-label="Let's discuss"></a>
+    <span id="top" style="position:absolute;top:0"></span>
+    <span id="video-types" style="position:absolute;top:33.25%"></span>
+    <span id="expertise" style="position:absolute;top:52.2%"></span>
+    <span id="pricing" style="position:absolute;top:61.95%"></span>
+    <span id="blog" style="position:absolute;top:19.4%"></span>
+    <span id="contact" style="position:absolute;top:85.1%"></span>
+  </main>
+</body>
+</html>
